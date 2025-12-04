@@ -1,0 +1,15 @@
+# Node modules (para front y back)
+**/node_modules/
+
+# Logs
+*.log
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
+
+# Dependencias de npm
+package-lock.json
+
+dist/
+build/
